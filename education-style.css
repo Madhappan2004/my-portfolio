@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;900&family=Manrope:wght@400;600;700&display=swap');
+
+:root{
+  --bg-1:#0f1115;
+  --bg-2:#171a21;
+  --ring:#5b7cfa;
+  --ring-2:#8b5cf6;
+  --text:#f4f4f6;
+  --muted:#9a9ea8;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  min-height:100vh;
+  background:
+    radial-gradient(circle at 50% 10%, rgba(91,124,250,0.16), transparent 55%),
+    var(--bg-1);
+  font-family:'Manrope', sans-serif;
+  color:var(--text);
+  padding:40px 20px 80px;
+}
+
+.page{
+  max-width:640px;
+  margin:0 auto;
+}
+
+.back-link{
+  display:inline-block;
+  color:var(--muted);
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
+  margin-bottom:24px;
+  transition:color 0.2s ease;
+}
+
+.back-link:hover{
+  color:var(--text);
+}
+
+.header{
+  text-align:center;
+  margin-bottom:36px;
+}
+
+.header-icon{
+  font-size:40px;
+  margin-bottom:8px;
+}
+
+.header h1{
+  font-family:'Fraunces', serif;
+  font-weight:900;
+  font-size:28px;
+}
+
+.subtitle{
+  color:var(--muted);
+  font-size:14px;
+  margin-top:6px;
+}
+
+.timeline{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  position:relative;
+}
+
+.edu-card{
+  background:var(--bg-2);
+  border:1px solid rgba(255,255,255,0.06);
+  border-radius:16px;
+  padding:22px;
+  display:flex;
+  align-items:flex-start;
+  gap:18px;
+  transition:transform 0.2s ease, border-color 0.2s ease;
+}
+
+.edu-card:hover{
+  transform:translateY(-3px);
+  border-color:var(--ring);
+}
+
+.edu-icon{
+  font-size:30px;
+  flex-shrink:0;
+  width:54px;
+  height:54px;
+  border-radius:12px;
+  background:linear-gradient(135deg, rgba(91,124,250,0.15), rgba(139,92,246,0.15));
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.edu-level{
+  display:inline-block;
+  font-size:11.5px;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color:var(--ring);
+  font-weight:700;
+  margin-bottom:6px;
+}
+
+.edu-info h3{
+  font-family:'Fraunces', serif;
+  font-size:17px;
+  margin-bottom:4px;
+  line-height:1.3;
+}
+
+.edu-school{
+  color:var(--muted);
+  font-size:13.5px;
+  margin-bottom:10px;
+}
+
+.edu-meta{
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap;
+  font-size:12.5px;
+  color:var(--muted);
+  border-top:1px solid rgba(255,255,255,0.06);
+  padding-top:10px;
+}
+
+.edu-meta span{
+  font-weight:600;
+  color:var(--text);
+}
+
+@media (max-width:480px){
+  .edu-card{flex-direction:column;}
+  .edu-meta{flex-direction:column;gap:6px;}
+}

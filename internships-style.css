@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;900&family=Manrope:wght@400;600;700&display=swap');
+
+:root{
+  --bg-1:#0f1115;
+  --bg-2:#171a21;
+  --ring:#5b7cfa;
+  --ring-2:#8b5cf6;
+  --text:#f4f4f6;
+  --muted:#9a9ea8;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  min-height:100vh;
+  background:
+    radial-gradient(circle at 50% 10%, rgba(91,124,250,0.16), transparent 55%),
+    var(--bg-1);
+  font-family:'Manrope', sans-serif;
+  color:var(--text);
+  padding:40px 20px 80px;
+}
+
+.page{
+  max-width:640px;
+  margin:0 auto;
+}
+
+.back-link{
+  display:inline-block;
+  color:var(--muted);
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
+  margin-bottom:24px;
+}
+
+.back-link:hover{
+  color:var(--text);
+}
+
+.header{
+  text-align:center;
+  margin-bottom:36px;
+}
+
+.header-icon{
+  font-size:40px;
+  margin-bottom:8px;
+}
+
+.header h1{
+  font-family:'Fraunces', serif;
+  font-weight:900;
+  font-size:28px;
+}
+
+.subtitle{
+  color:var(--muted);
+  font-size:14px;
+  margin-top:6px;
+}
+
+.internship-list{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.intern-card{
+  background:var(--bg-2);
+  border:1px solid rgba(255,255,255,0.06);
+  border-radius:16px;
+  padding:22px;
+  transition:transform 0.2s ease, border-color 0.2s ease;
+}
+
+.intern-card:hover{
+  transform:translateY(-3px);
+  border-color:var(--ring);
+}
+
+.intern-top{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  margin-bottom:14px;
+}
+
+.intern-icon{
+  font-size:26px;
+  flex-shrink:0;
+  width:48px;
+  height:48px;
+  border-radius:12px;
+  background:linear-gradient(135deg, rgba(91,124,250,0.15), rgba(139,92,246,0.15));
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.intern-info h3{
+  font-family:'Fraunces', serif;
+  font-size:16.5px;
+  margin-bottom:3px;
+}
+
+.intern-company{
+  color:var(--muted);
+  font-size:13px;
+}
+
+.intern-meta{
+  display:flex;
+  gap:16px;
+  flex-wrap:wrap;
+  font-size:12.5px;
+  color:var(--muted);
+  border-top:1px solid rgba(255,255,255,0.06);
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  padding:10px 0;
+  margin-bottom:12px;
+}
+
+.intern-meta span{
+  font-weight:600;
+  color:var(--text);
+}
+
+.intern-desc{
+  color:var(--muted);
+  font-size:13.5px;
+  line-height:1.5;
+  margin-bottom:16px;
+}
+
+.cert-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  background:linear-gradient(90deg, var(--ring), var(--ring-2));
+  color:#fff;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:700;
+  padding:9px 18px;
+  border-radius:999px;
+  transition:transform 0.2s ease;
+}
+
+.cert-btn:hover{
+  transform:translateY(-2px);
+}
+
+@media (max-width:480px){
+  .intern-meta{flex-direction:column;gap:6px;}
+}
